@@ -1,6 +1,7 @@
 import React, { useRef, useState,useEffect } from 'react'
 import { client } from '../constant';
 function useFetchSingle(id,item) {
+   console.log("logging id for debugging purpose: ",id); 
    const [imageData,setImageData]=useState(null);
    const [isloading,setLoading]=useState(true);
    const [error,setError]=useState(null);
