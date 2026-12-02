@@ -12,8 +12,9 @@ function useFetchSingle(id,item) {
         else{
             timerId.current=setTimeout(()=>{
                 client.photos.show({id})
-                .then((val)=>{ setLoading(false); setImageData(val)})
+                .then((val)=>{ setLoading(false); console.log("debugging purpose",val);  setImageData(val)})
                 .catch((err)=>{  
+                    console.log("In error!"); 
                     setError('Error! Occured in single fetcher');
                 }); 
             },300)
